@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("./sky.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Main Card */
+.weather-card {
+    width: 350px;
+    padding: 25px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    color: white;
+    text-align: center;
+}
+
+
+/* Search */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+
+    padding: 10px 15px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 20px;
+}
+
+
+.search-box button {
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+
+/* Weather Info */
+.weather-info {
+    margin-top: 30px;
+}
+
+
+.weather-icon {
+    font-size: 40px;
+}
+
+
+.temperature {
+    font-size: 35px;
+    margin: 10px;
+}
+
+
+.condition {
+    font-size: 20px;
+}
+
+
+.location {
+    margin-top: 5px;
+}
+
+
+/* Details */
+.details {
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: space-around;
+
+    font-size: 18px;
+}
